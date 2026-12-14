@@ -213,6 +213,14 @@ footer nav{display:flex;flex-wrap:wrap;gap:8px 22px}
 .fl.wa{background:#25D366;color:#fff;height:58px;min-width:58px;padding:0 17px}
 .fl.wa svg{width:26px;height:26px;flex:none}
 .banner{background:#E7E3F1;color:#2E2B3A;font-size:13px;text-align:center;padding:8px 16px}
+.where{grid-column:1/-1;margin-top:clamp(20px,3vw,36px);padding-top:clamp(20px,3vw,32px);border-top:1px solid rgba(255,255,255,.25);display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1fr) minmax(0,1fr);gap:clamp(16px,2.4vw,28px);align-items:center}
+.where h3{font-size:clamp(24px,2.6vw,30px);margin:0 0 10px}
+.where p{margin:0 0 12px;color:var(--mut)}
+.where address{font-style:normal;color:var(--ink);font-weight:500;line-height:1.6}
+.where figure{margin:0}
+.where img{display:block;width:100%;height:auto;aspect-ratio:4/3;border-radius:22px;object-fit:cover;box-shadow:0 26px 50px -28px rgba(46,43,58,.7)}
+@media(max-width:800px){.where{grid-template-columns:1fr 1fr}.where .txt{grid-column:1/-1}}
+@media(max-width:520px){.where{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -323,7 +331,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:8px 22px}
  <div class="modes">
   <div class="mode on"><svg viewBox="0 0 56 56"><circle cx="28" cy="28" r="28" fill="#8A82B8"/><rect x="14" y="20" width="20" height="16" rx="3" fill="none" stroke="#fff" stroke-width="2.2"/><path d="M34 25l8-4v14l-8-4" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"/><circle cx="24" cy="28" r="3" fill="#E9B49A"/></svg><h3>Primera videollamada gratuita</h3><p>Escríbeme y buscamos un momento para hablar 15 minutos, sin compromiso, y resolver tus dudas.</p></div>
   <div class="mode"><svg viewBox="0 0 56 56"><circle cx="28" cy="28" r="28" fill="#E7E3F1"/><rect x="15" y="18" width="26" height="17" rx="3" fill="none" stroke="#6E659E" stroke-width="2.2"/><path d="M22 40h12" stroke="#6E659E" stroke-width="2.2" stroke-linecap="round"/><circle cx="28" cy="26.5" r="3" fill="#E9B49A"/></svg><h3>Sesiones online</h3><p>Por videollamada, desde donde estés, en España o fuera. Solo necesitas un lugar tranquilo y conexión.</p></div>
-  <div class="mode"><svg viewBox="0 0 56 56"><circle cx="28" cy="28" r="28" fill="#E7E3F1"/><path d="M19 40V27a9 9 0 0 1 18 0v13" fill="none" stroke="#6E659E" stroke-width="2.2"/><path d="M15 40h26" stroke="#6E659E" stroke-width="2.2" stroke-linecap="round"/><circle cx="28" cy="31" r="3" fill="#E9B49A"/></svg><h3>Presencial en Madrid</h3><p>En una consulta sanitaria autorizada en Ciudad Lineal, a un paso del metro Pueblo Nuevo (líneas 5 y 7). Te cuento horarios al escribirme.</p></div>
+  <div class="mode"><svg viewBox="0 0 56 56"><circle cx="28" cy="28" r="28" fill="#E7E3F1"/><path d="M19 40V27a9 9 0 0 1 18 0v13" fill="none" stroke="#6E659E" stroke-width="2.2"/><path d="M15 40h26" stroke="#6E659E" stroke-width="2.2" stroke-linecap="round"/><circle cx="28" cy="31" r="3" fill="#E9B49A"/></svg><h3>Presencial en Madrid</h3><p>En C. Gutierre de Cetina 19, 1ºD, 28017 Madrid, a un paso del metro Pueblo Nuevo (líneas 5 y 7). Te cuento horarios al escribirme.</p></div>
  </div>
 </div></section>
 
@@ -358,7 +366,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:8px 22px}
    <li><a href="https://wa.me/34624672644"><svg><use href="#wa"/></svg>WhatsApp +34 624 67 26 44</a></li>
    <li><a href="mailto:v.dirico@cop.es?subject=Consulta%20desde%20la%20web"><svg><use href="#mail"/></svg>v.dirico@cop.es</a></li>
    <li><a href="https://www.instagram.com/psicologa.veronicadirico/"><svg><use href="#ig"/></svg>@psicologa.veronicadirico</a></li>
-   <li><span><svg><use href="#pin"/></svg>Online · Presencial en Madrid</span></li>
+   <li><a href="#consulta-presencial"><svg><use href="#pin"/></svg>Online · Presencial en Madrid, con cita previa</a></li>
   </ul>
   
  </div>
@@ -370,6 +378,16 @@ footer nav{display:flex;flex-wrap:wrap;gap:8px 22px}
   <a class="btn ghost" href="tel:+34624672644"><svg viewBox="0 0 24 24"><path d="M7 3h4l1.5 4.5-2.5 2a11 11 0 0 0 4.5 4.5l2-2.5L21 13v4a2 2 0 0 1-2 2A16 16 0 0 1 5 5a2 2 0 0 1 2-2Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>Llamar: 624 67 26 44</a>
   <p class="fnote">Para cuidar tu privacidad, no incluyas información de salud detallada en este primer mensaje. Con unas líneas basta para ponernos en contacto. Al escribirme aceptas que trate tus datos para responderte, según la <a href="#privacidad">política de privacidad</a>.</p>
  </div>
+ <div class="where" id="consulta-presencial">
+  <div class="txt">
+   <h3>Consulta presencial</h3>
+   <p>Un despacho tranquilo y luminoso, dentro de un centro sanitario autorizado por la Comunidad de Madrid. Si lo prefieres, también podemos vernos online.</p>
+   <address>C. Gutierre de Cetina 19, 1ºD<br>28017 Madrid</address>
+   <p style="margin:10px 0 0">Atención con cita previa.</p>
+  </div>
+  <figure><img src="img/despacho-1.jpg" alt="Despacho de consulta con sofá gris, sillón amarillo y escritorio de madera" width="1200" height="840" loading="lazy"></figure>
+  <figure><img src="img/despacho-2.jpg" alt="Rincón del despacho con sillón amarillo y sofá" width="1000" height="700" loading="lazy"></figure>
+ </div>
 
 </div></section>
 
@@ -379,9 +397,10 @@ footer nav{display:flex;flex-wrap:wrap;gap:8px 22px}
   <p>En cumplimiento del artículo 10 de la Ley 34/2002, de Servicios de la Sociedad de la Información y de Comercio Electrónico (LSSI-CE), se informa:</p>
   <ul>
    <li><b>Titular:</b> Verónica Di Rico · NIE Y7009278L</li>
-   <li><b>Domicilio profesional:</b> C. Galeón 6, Madrid · <b>Correo:</b> v.dirico@cop.es · <b>Teléfono:</b> +34 624 67 26 44</li>
+   <li><b>Domicilio profesional:</b> C. Gutierre de Cetina 19, 1ºD, 28017 Madrid · <b>Correo:</b> v.dirico@cop.es · <b>Teléfono:</b> +34 624 67 26 44</li>
    <li><b>Profesión regulada:</b> Psicóloga General Sanitaria.</li>
    <li><b>Titulación:</b> Licenciatura en Psicología, Universidad de la Marina Mercante (Buenos Aires, Argentina). Homologada al título de Máster Universitario en Psicología General Sanitaria por el Ministerio de Ciencia, Innovación y Universidades de España.</li>
+   <li><b>Atención presencial:</b> en centro sanitario autorizado por la Comunidad de Madrid, n.º de registro CS 21602, C. Gutierre de Cetina 19, 1ºD, 28017 Madrid.</li>
    <li><b>Colegio profesional:</b> Colegio Oficial de la Psicología de Madrid, n.º de colegiada M-46046 (copmadrid.org).</li>
    <li><b>Normas profesionales aplicables:</b> Código Deontológico de la Psicología; Ley 44/2003, de ordenación de las profesiones sanitarias; Ley 41/2002, de autonomía del paciente. Puedes consultarlas en copmadrid.org y boe.es.</li>
    <li><b>Seguro de responsabilidad civil profesional:</b> la titular dispone de seguro de responsabilidad civil profesional. Puedes solicitar los datos de la aseguradora y su cobertura escribiendo a v.dirico@cop.es.</li>
@@ -390,7 +409,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:8px 22px}
   <p><b>Propiedad intelectual:</b> los textos, el logotipo y el diseño de esta web pertenecen a Verónica Di Rico. No pueden reproducirse sin autorización escrita. La titular no se hace responsable del contenido de las webs externas a las que se enlace.</p>
  </details>
  <details id="privacidad"><summary>Política de privacidad</summary>
-  <p><b>Responsable:</b> Verónica Di Rico, NIE Y7009278L, C. Galeón 6, Madrid, v.dirico@cop.es.</p>
+  <p><b>Responsable:</b> Verónica Di Rico, NIE Y7009278L, C. Gutierre de Cetina 19, 1ºD, 28017 Madrid, v.dirico@cop.es.</p>
   <p><b>Qué datos tratamos:</b> los que nos facilitas al escribir por WhatsApp o correo, o al llamar (nombre, contacto y lo que decidas contarnos). Si inicias terapia, los datos de tu historia clínica, que son datos de salud.</p>
   <p><b>Finalidades y base legal:</b> responder a tu consulta, con el consentimiento que das al escribirnos (art. 6.1.a y, si incluyes datos de salud, 9.2.a RGPD); prestarte la atención psicológica y gestionar la historia clínica, por la relación asistencial y la normativa sanitaria (art. 6.1.b, 6.1.c y 9.2.h RGPD); y facturar, por obligación legal (art. 6.1.c RGPD).</p>
     <p><b>Conservación:</b> los mensajes de contacto, hasta resolver tu consulta y como máximo 6 meses si no inicias terapia; la historia clínica, un mínimo de cinco años desde el alta (Ley 41/2002); los datos de facturación, los plazos que fija la normativa fiscal.</p>
